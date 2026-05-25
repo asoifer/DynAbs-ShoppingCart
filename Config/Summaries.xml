@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Summaries>
+  <Microsoft.EntityFrameworkCore>
+    <DbSet>
+	  <Methods>
+	    <Find>
+		  <AnnotationType>Custom</AnnotationType>
+		  <Annotation>"Fresh.{}.{R;R.?;R.*.?;P;P.?;P.*.?}.{RV;RV.?}.{}"</Annotation>
+		</Find>
+      </Methods>
+	</DbSet>
+  </Microsoft.EntityFrameworkCore>
+  <System.Linq>
+    <Queryable>
+	  <Methods>
+	    <FirstOrDefault>
+		  <AnnotationType>Custom</AnnotationType>
+		  <Annotation>"Fresh.{}.{R;R.?;R.*.?;P;P.?;P.*.?}.{RV;RV.?}.{}"</Annotation>
+		</FirstOrDefault>
+      </Methods>
+	</Queryable>
+  </System.Linq>
+</Summaries>

@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<UserConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <solutionFiles>
+    <solutionPath>.\ShoppingCart\ShoppingCart.sln</solutionPath>
+    <compilationOutputFolder>.\Compilation</compilationOutputFolder>
+    <executableProject>ShoppingCart</executableProject>
+  </solutionFiles>
+  <criteria>
+    <lines>
+      <FileLine>
+        <file>.\ShoppingCart\Controllers\CartController.cs</file>
+        <line>38</line>
+      </FileLine>
+    </lines>
+    <mode>OnlyInstrument</mode>
+    <fileTraceInput>true</fileTraceInput>
+  </criteria>
+</UserConfiguration>
