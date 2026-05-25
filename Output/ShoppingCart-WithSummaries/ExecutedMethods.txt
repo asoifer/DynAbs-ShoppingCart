@@ -1,0 +1,25 @@
+|||FirstProcess||OTHER|0|
+|Microsoft.AspNetCore.Builder|WebApplication|CreateBuilder|string[] args|METHOD|1|FULL HAVOC
+|Microsoft.Extensions.DependencyInjection|MvcServiceCollectionExtensions|AddControllers|Microsoft.Extensions.DependencyInjection.IServiceCollection services|METHOD|1|FULL HAVOC
+|Microsoft.Extensions.DependencyInjection|EntityFrameworkServiceCollectionExtensions|AddDbContext|Microsoft.Extensions.DependencyInjection.IServiceCollection serviceCollection,System.Action<Microsoft.EntityFrameworkCore.DbContextOptionsBuilder>? optionsAction,Microsoft.Extensions.DependencyInjection.ServiceLifetime contextLifetime,Microsoft.Extensions.DependencyInjection.ServiceLifetime optionsLifetime|METHOD|1|FULL HAVOC
+|Microsoft.AspNetCore.Builder|WebApplicationBuilder|Build||METHOD|1|FULL HAVOC
+|Microsoft.Extensions.DependencyInjection|ServiceProviderServiceExtensions|CreateScope|System.IServiceProvider provider|METHOD|1|FULL HAVOC
+|Microsoft.Extensions.DependencyInjection|ServiceProviderServiceExtensions|GetRequiredService|System.IServiceProvider provider|METHOD|1|FULL HAVOC
+|Microsoft.EntityFrameworkCore|DbContext|ctor||METHOD|4|FULL HAVOC
+|System.Linq|Enumerable|Contains|System.Collections.Generic.IEnumerable<string> source,string value|METHOD|1|FULL HAVOC
+|Microsoft.EntityFrameworkCore|RelationalDatabaseFacadeExtensions|Migrate|Microsoft.EntityFrameworkCore.Infrastructure.DatabaseFacade databaseFacade|METHOD|1|FULL HAVOC
+|Microsoft.EntityFrameworkCore|ModelBuilder|Entity||METHOD|6|FULL HAVOC
+|Microsoft.EntityFrameworkCore.Metadata.Builders|EntityTypeBuilder|HasOne|System.Linq.Expressions.Expression<System.Func<ShoppingCart.Models.Stock, ShoppingCart.Models.Product?>>? navigationExpression|METHOD|3|FULL HAVOC
+|System|String|.ctor||PROPERTY|4|FULL HAVOC
+|Microsoft.EntityFrameworkCore.Metadata.Builders|ReferenceNavigationBuilder|WithOne|string? navigationName|METHOD|1|FULL HAVOC
+|Microsoft.EntityFrameworkCore.Metadata.Builders|ReferenceReferenceBuilder|HasForeignKey|System.Linq.Expressions.Expression<System.Func<ShoppingCart.Models.Stock, object?>> foreignKeyExpression|METHOD|1|FULL HAVOC
+|Microsoft.EntityFrameworkCore.Metadata.Builders|ReferenceNavigationBuilder|WithMany|string? navigationName|METHOD|2|FULL HAVOC
+|Microsoft.EntityFrameworkCore.Metadata.Builders|ReferenceCollectionBuilder|HasForeignKey|System.Linq.Expressions.Expression<System.Func<ShoppingCart.Models.CartEntry, object?>> foreignKeyExpression|METHOD|2|FULL HAVOC
+|Microsoft.EntityFrameworkCore.Metadata.Builders|EntityTypeBuilder|HasData|ShoppingCart.Models.User[] data|METHOD|3|FULL HAVOC
+|Microsoft.AspNetCore.Builder|ControllerEndpointRouteBuilderExtensions|MapControllers|Microsoft.AspNetCore.Routing.IEndpointRouteBuilder endpoints|METHOD|1|FULL HAVOC
+|Microsoft.AspNetCore.Builder|WebApplication|Run|string? url|METHOD|1|FULL HAVOC
+|Microsoft.AspNetCore.Mvc|ControllerBase|ctor||METHOD|2|FULL HAVOC
+|System.Linq|Queryable|FirstOrDefault|System.Linq.IQueryable<ShoppingCart.Models.User> source,System.Linq.Expressions.Expression<System.Func<ShoppingCart.Models.User, bool>> predicate|METHOD|3|Fresh.{}.{R;R.?;R.*.?;P;P.?;P.*.?}.{RV.?}.{}<EOF>
+|Microsoft.EntityFrameworkCore|DbSet|Find|object?[]? keyValues|METHOD|1|Fresh.{}.{R;R.?;R.*.?;P;P.?;P.*.?}.{RV.?}.{}<EOF>
+|Microsoft.EntityFrameworkCore|DbContext|SaveChanges||METHOD|1|FULL HAVOC
+|Microsoft.AspNetCore.Mvc|ControllerBase|Ok|object? value|METHOD|1|FULL HAVOC
